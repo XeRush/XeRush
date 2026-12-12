@@ -11,7 +11,7 @@ Engineering intelligent systems with a focus on performance, reliability, and sc
 
 ### Exploring
 
-- **Systems Engineering** — Rust, eBPF, concurrency, tokio, nix, rustix, socket2.
+- **Systems Engineering** — Rust, eBPF, concurrency, tokio, nix, rustix, socket2, tonic, serde, POSIX.
 - **Cloud & Infrastructure** — DevOps, Linux, IaC and cloud-native architectures.
 - **Security Operations** — Infrastructure security, system hardening and DevSecOps.
 
