@@ -16,6 +16,6 @@ Engineering intelligent systems with a focus on performance, reliability, and sc
 - **Security Operations** — Infrastructure security, system hardening and DevSecOps.
 
 ### Connect with me
-- **LinkedIn:** [Archit Nirula](www.linkedin.com/in/archit-nirula-b756572a1)
-- **Medium:**   [@xerush](xerush.medium.com)
+- **LinkedIn:** [Archit Nirula](https://www.linkedin.com/in/archit-nirula-b756572a1/)
+- **Medium:**   [@xerush](https://xerush.medium.com/)
 - **SubStack:** [@architnirula](https://substack.com/@architnirula?utm_source=share&utm_medium=android&r=9fjzmt)
